@@ -224,7 +224,7 @@ Vercel automatically detects Vite and configures the build.
 
 ## Author
 
-**Mehmet Fatih Zorlu**  
+**Muhammet Furkan Zorlu**  
 Istanbul University - Faculty of Computer and Information Technologies  
 CITF1003 - Introduction to Information Technologies and Applications
 
